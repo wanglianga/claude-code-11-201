@@ -1,0 +1,11 @@
+services:
+  rehearsal-score-stand:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: rehearsal-score-workbench:1.0.0
+    container_name: rehearsal-score-stand
+    ports:
+      # 宿主机 8080 -> 容器 80；浏览器打开 http://127.0.0.1:8080/
+      - "8080:80"
+    restart: unless-stopped

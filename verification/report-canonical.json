@@ -1,0 +1,1938 @@
+{
+  "generatedAt": "2026-12-12T04:32:38.257Z",
+  "appUrl": "http://127.0.0.1:4173/",
+  "browser": "Playwright Chromium (headless), viewport 800x680, CPU throttling x4",
+  "blockMs": 420,
+  "totalChecks": 76,
+  "passedChecks": 76,
+  "failedChecks": 0,
+  "scenarios": [
+    {
+      "scenario": "main-before",
+      "ok": true
+    },
+    {
+      "scenario": "main-after",
+      "ok": true
+    },
+    {
+      "scenario": "window28",
+      "ok": true,
+      "domRows": [
+        {
+          "beat": 64,
+          "bar": 17,
+          "b": 1,
+          "t": 960.0000000000005,
+          "kind": "advance"
+        },
+        {
+          "beat": 65,
+          "bar": 17,
+          "b": 2,
+          "t": 1200.0000000000016,
+          "kind": "advance"
+        },
+        {
+          "beat": 66,
+          "bar": 17,
+          "b": 3,
+          "t": 1440.0000000000018,
+          "kind": "advance"
+        },
+        {
+          "beat": 67,
+          "bar": 17,
+          "b": 4,
+          "t": 1680.000000000001,
+          "kind": "advance"
+        },
+        {
+          "beat": 68,
+          "bar": 18,
+          "b": 1,
+          "t": 1920.0000000000023,
+          "kind": "advance"
+        },
+        {
+          "beat": 69,
+          "bar": 18,
+          "b": 2,
+          "t": 2160.000000000002,
+          "kind": "advance"
+        },
+        {
+          "beat": 70,
+          "bar": 18,
+          "b": 3,
+          "t": 2400.000000000002,
+          "kind": "advance"
+        },
+        {
+          "beat": 71,
+          "bar": 18,
+          "b": 4,
+          "t": 2640.0000000000014,
+          "kind": "advance"
+        },
+        {
+          "beat": 72,
+          "bar": 19,
+          "b": 1,
+          "t": 2880.000000000001,
+          "kind": "advance"
+        },
+        {
+          "beat": 73,
+          "bar": 19,
+          "b": 2,
+          "t": 3119.9999999999995,
+          "kind": "advance"
+        },
+        {
+          "beat": 74,
+          "bar": 19,
+          "b": 3,
+          "t": 3359.999999999999,
+          "kind": "advance"
+        },
+        {
+          "beat": 75,
+          "bar": 19,
+          "b": 4,
+          "t": 3599.999999999999,
+          "kind": "advance"
+        },
+        {
+          "beat": 76,
+          "bar": 20,
+          "b": 1,
+          "t": 3839.999999999998,
+          "kind": "advance"
+        },
+        {
+          "beat": 77,
+          "bar": 20,
+          "b": 2,
+          "t": 4079.999999999998,
+          "kind": "advance"
+        },
+        {
+          "beat": 78,
+          "bar": 20,
+          "b": 3,
+          "t": 4319.999999999997,
+          "kind": "advance"
+        },
+        {
+          "beat": 79,
+          "bar": 20,
+          "b": 4,
+          "t": 4559.999999999998,
+          "kind": "advance"
+        },
+        {
+          "beat": 80,
+          "bar": 21,
+          "b": 1,
+          "t": 4799.999999999998,
+          "kind": "advance"
+        },
+        {
+          "beat": 81,
+          "bar": 21,
+          "b": 2,
+          "t": 5039.999999999998,
+          "kind": "advance"
+        },
+        {
+          "beat": 82,
+          "bar": 21,
+          "b": 3,
+          "t": 5279.999999999999,
+          "kind": "advance"
+        },
+        {
+          "beat": 83,
+          "bar": 21,
+          "b": 4,
+          "t": 5519.999999999999,
+          "kind": "advance"
+        },
+        {
+          "beat": 84,
+          "bar": 22,
+          "b": 1,
+          "t": 5760,
+          "kind": "advance"
+        },
+        {
+          "beat": 85,
+          "bar": 22,
+          "b": 2,
+          "t": 6000,
+          "kind": "advance"
+        },
+        {
+          "beat": 86,
+          "bar": 22,
+          "b": 3,
+          "t": 6239.999999999999,
+          "kind": "advance"
+        },
+        {
+          "beat": 87,
+          "bar": 22,
+          "b": 4,
+          "t": 6479.999999999999,
+          "kind": "advance"
+        }
+      ]
+    },
+    {
+      "scenario": "static-scores",
+      "ok": true
+    }
+  ],
+  "metrics": {
+    "main-before-blockPlan": {
+      "offsetMs": -80,
+      "durationMs": 420,
+      "armWall": 1860.7000000029802,
+      "targetEndAbs": 1991.900000003479,
+      "plannedStartAbs": 1911.900000003479,
+      "delayMs": 51.200000000498676
+    },
+    "main-before-blockActual": {
+      "startAbs": 1912.2000000029802,
+      "endAbs": 2332.3000000044703,
+      "durationMs": 420,
+      "actualDurationMs": 420.1000000014901
+    },
+    "main-before-recordCount": 11,
+    "main-before-vtDelta": {
+      "stReg": 15,
+      "stExec": 10,
+      "siReg": 0,
+      "siExec": 0,
+      "rafReg": 0,
+      "rafExec": 0
+    },
+    "main-before-vtTotalExec": 10,
+    "main-before-chainStats": {
+      "chainRegistered": 14,
+      "chainExecuted": 9,
+      "chainSuperseded": 0,
+      "blockTimersRegistered": 1,
+      "syncCalls": 15
+    },
+    "main-before-openProbe": {
+      "open": true,
+      "rowCount": 5,
+      "lastBeatDom": 64,
+      "lastBeatEngine": 64,
+      "pnow": 2364.39999999851,
+      "nodeMs": 4
+    },
+    "main-before-actionLog": [
+      {
+        "label": "select-target-16",
+        "selector": "#target",
+        "value": "16",
+        "nodeBefore": 1797049941242,
+        "nodeAfter": 1797049941317
+      },
+      {
+        "label": "idle-seek-16",
+        "selector": "#seek",
+        "nodeBefore": 1797049941317,
+        "nodeAfter": 1797049941374
+      },
+      {
+        "label": "start-bar16-@240",
+        "selector": "#transport",
+        "nodeBefore": 1797049941377,
+        "nodeAfter": 1797049941419
+      },
+      {
+        "label": "pause-~650",
+        "selector": "#transport",
+        "nodeBefore": 1797049942070,
+        "nodeAfter": 1797049942113
+      },
+      {
+        "label": "resume-~320",
+        "selector": "#transport",
+        "nodeBefore": 1797049942434,
+        "nodeAfter": 1797049942475
+      },
+      {
+        "label": "period-400",
+        "selector": "#period",
+        "value": "400",
+        "nodeBefore": 1797049942635,
+        "nodeAfter": 1797049942652
+      },
+      {
+        "label": "open-checklist-at-recovery",
+        "nodeBefore": 1797049943131,
+        "nodeAfter": 1797049943159,
+        "via": "evaluate-click"
+      },
+      {
+        "label": "switch-edition-B",
+        "selector": "#edition",
+        "value": "B",
+        "nodeBefore": 1797049943258,
+        "nodeAfter": 1797049943272
+      },
+      {
+        "label": "select-target-70",
+        "selector": "#target",
+        "value": "70",
+        "nodeBefore": 1797049943272,
+        "nodeAfter": 1797049943287
+      },
+      {
+        "label": "seek-bar70",
+        "selector": "#seek",
+        "nodeBefore": 1797049943287,
+        "nodeAfter": 1797049943363
+      },
+      {
+        "label": "period-160",
+        "selector": "#period",
+        "value": "160",
+        "nodeBefore": 1797049943503,
+        "nodeAfter": 1797049943512
+      },
+      {
+        "label": "final-pause",
+        "selector": "#transport",
+        "nodeBefore": 1797049944123,
+        "nodeAfter": 1797049944177
+      }
+    ],
+    "main-before-maxRecordTimeErrMs": 0,
+    "main-before-placement": {
+      "offsetSpec": -80,
+      "targetEndAbs": 1991.9000000034762,
+      "blockStart": 1912.2000000029802,
+      "blockEnd": 2332.3000000044703,
+      "placementErrMs": 0.3,
+      "actualDuration": 420.1000000014901
+    },
+    "main-before-expectedAtBlockEnd": {
+      "pos": 64.85100000000249,
+      "beat": 64,
+      "bar": 17,
+      "beatInBar": 1
+    },
+    "main-before-recoveryFrameLatencyMs": 10.2,
+    "main-before-checklistReadyLatencyMs": 13.8,
+    "main-before-openOpLagMs": 25,
+    "main-before-atOpen": {
+      "pos": 64.91350000000249,
+      "beat": 64,
+      "bar": 17,
+      "beatInBar": 1
+    },
+    "main-before-openBeatCheckableLatencyMs": 13.8,
+    "main-before-highlightLagMs": {
+      "maxLate": 13.1,
+      "maxEarly": 4.9
+    },
+    "main-before-callbackBudget": {
+      "N": 11,
+      "chainExecuted": 9,
+      "chainRegistered": 14,
+      "vtTotalExec": 10,
+      "budget": 30
+    },
+    "main-after-blockPlan": {
+      "offsetMs": 80,
+      "durationMs": 420,
+      "armWall": 1846.6999999955297,
+      "targetEndAbs": 1976.9333333248883,
+      "plannedStartAbs": 2056.9333333248883,
+      "delayMs": 210.23333332935863
+    },
+    "main-after-blockActual": {
+      "startAbs": 2059.10000000149,
+      "endAbs": 2479.10000000149,
+      "durationMs": 420,
+      "actualDurationMs": 420
+    },
+    "main-after-recordCount": 11,
+    "main-after-vtDelta": {
+      "stReg": 15,
+      "stExec": 10,
+      "siReg": 0,
+      "siExec": 0,
+      "rafReg": 0,
+      "rafExec": 0
+    },
+    "main-after-vtTotalExec": 10,
+    "main-after-chainStats": {
+      "chainRegistered": 14,
+      "chainExecuted": 9,
+      "chainSuperseded": 0,
+      "blockTimersRegistered": 1,
+      "syncCalls": 15
+    },
+    "main-after-openProbe": {
+      "open": true,
+      "rowCount": 6,
+      "lastBeatDom": 65,
+      "lastBeatEngine": 65,
+      "pnow": 2529,
+      "nodeMs": 31
+    },
+    "main-after-actionLog": [
+      {
+        "label": "select-target-16",
+        "selector": "#target",
+        "value": "16",
+        "nodeBefore": 1797049944863,
+        "nodeAfter": 1797049944932
+      },
+      {
+        "label": "idle-seek-16",
+        "selector": "#seek",
+        "nodeBefore": 1797049944932,
+        "nodeAfter": 1797049944986
+      },
+      {
+        "label": "start-bar16-@240",
+        "selector": "#transport",
+        "nodeBefore": 1797049944991,
+        "nodeAfter": 1797049945037
+      },
+      {
+        "label": "pause-~650",
+        "selector": "#transport",
+        "nodeBefore": 1797049945687,
+        "nodeAfter": 1797049945731
+      },
+      {
+        "label": "resume-~320",
+        "selector": "#transport",
+        "nodeBefore": 1797049946051,
+        "nodeAfter": 1797049946096
+      },
+      {
+        "label": "period-400",
+        "selector": "#period",
+        "value": "400",
+        "nodeBefore": 1797049946256,
+        "nodeAfter": 1797049946271
+      },
+      {
+        "label": "open-checklist-at-recovery",
+        "nodeBefore": 1797049946911,
+        "nodeAfter": 1797049946929,
+        "via": "evaluate-click"
+      },
+      {
+        "label": "switch-edition-B",
+        "selector": "#edition",
+        "value": "B",
+        "nodeBefore": 1797049947005,
+        "nodeAfter": 1797049947022
+      },
+      {
+        "label": "select-target-70",
+        "selector": "#target",
+        "value": "70",
+        "nodeBefore": 1797049947022,
+        "nodeAfter": 1797049947044
+      },
+      {
+        "label": "seek-bar70",
+        "selector": "#seek",
+        "nodeBefore": 1797049947044,
+        "nodeAfter": 1797049947129
+      },
+      {
+        "label": "period-160",
+        "selector": "#period",
+        "value": "160",
+        "nodeBefore": 1797049947269,
+        "nodeAfter": 1797049947284
+      },
+      {
+        "label": "final-pause",
+        "selector": "#transport",
+        "nodeBefore": 1797049947895,
+        "nodeAfter": 1797049947952
+      }
+    ],
+    "main-after-maxRecordTimeErrMs": 0,
+    "main-after-placement": {
+      "offsetSpec": 80,
+      "targetEndAbs": 1976.9333333248912,
+      "blockStart": 2059.10000000149,
+      "blockEnd": 2479.10000000149,
+      "placementErrMs": 2.2,
+      "actualDuration": 420
+    },
+    "main-after-expectedAtBlockEnd": {
+      "pos": 65.2554166666915,
+      "beat": 65,
+      "bar": 17,
+      "beatInBar": 2
+    },
+    "main-after-recoveryFrameLatencyMs": 7,
+    "main-after-checklistReadyLatencyMs": 7,
+    "main-after-openOpLagMs": 15.7,
+    "main-after-atOpen": {
+      "pos": 65.29466666668033,
+      "beat": 65,
+      "bar": 17,
+      "beatInBar": 2
+    },
+    "main-after-openBeatCheckableLatencyMs": 7,
+    "main-after-highlightLagMs": {
+      "maxLate": 16.2,
+      "maxEarly": 6.4
+    },
+    "main-after-callbackBudget": {
+      "N": 11,
+      "chainExecuted": 9,
+      "chainRegistered": 14,
+      "vtTotalExec": 10,
+      "budget": 30
+    },
+    "window28-recordCount": 28,
+    "window28-vtDelta": {
+      "stExec": 27,
+      "siExec": 0,
+      "rafExec": 0,
+      "stReg": 28,
+      "siReg": 0,
+      "rafReg": 0
+    },
+    "window28-chainStats": {
+      "chainRegistered": 28,
+      "chainExecuted": 27,
+      "chainSuperseded": 0,
+      "blockTimersRegistered": 0,
+      "syncCalls": 28
+    },
+    "window28-windowDomRows": [
+      {
+        "beat": 64,
+        "bar": 17,
+        "b": 1,
+        "t": 960.0000000000005,
+        "kind": "advance"
+      },
+      {
+        "beat": 65,
+        "bar": 17,
+        "b": 2,
+        "t": 1200.0000000000016,
+        "kind": "advance"
+      },
+      {
+        "beat": 66,
+        "bar": 17,
+        "b": 3,
+        "t": 1440.0000000000018,
+        "kind": "advance"
+      },
+      {
+        "beat": 67,
+        "bar": 17,
+        "b": 4,
+        "t": 1680.000000000001,
+        "kind": "advance"
+      },
+      {
+        "beat": 68,
+        "bar": 18,
+        "b": 1,
+        "t": 1920.0000000000023,
+        "kind": "advance"
+      },
+      {
+        "beat": 69,
+        "bar": 18,
+        "b": 2,
+        "t": 2160.000000000002,
+        "kind": "advance"
+      },
+      {
+        "beat": 70,
+        "bar": 18,
+        "b": 3,
+        "t": 2400.000000000002,
+        "kind": "advance"
+      },
+      {
+        "beat": 71,
+        "bar": 18,
+        "b": 4,
+        "t": 2640.0000000000014,
+        "kind": "advance"
+      },
+      {
+        "beat": 72,
+        "bar": 19,
+        "b": 1,
+        "t": 2880.000000000001,
+        "kind": "advance"
+      },
+      {
+        "beat": 73,
+        "bar": 19,
+        "b": 2,
+        "t": 3119.9999999999995,
+        "kind": "advance"
+      },
+      {
+        "beat": 74,
+        "bar": 19,
+        "b": 3,
+        "t": 3359.999999999999,
+        "kind": "advance"
+      },
+      {
+        "beat": 75,
+        "bar": 19,
+        "b": 4,
+        "t": 3599.999999999999,
+        "kind": "advance"
+      },
+      {
+        "beat": 76,
+        "bar": 20,
+        "b": 1,
+        "t": 3839.999999999998,
+        "kind": "advance"
+      },
+      {
+        "beat": 77,
+        "bar": 20,
+        "b": 2,
+        "t": 4079.999999999998,
+        "kind": "advance"
+      },
+      {
+        "beat": 78,
+        "bar": 20,
+        "b": 3,
+        "t": 4319.999999999997,
+        "kind": "advance"
+      },
+      {
+        "beat": 79,
+        "bar": 20,
+        "b": 4,
+        "t": 4559.999999999998,
+        "kind": "advance"
+      },
+      {
+        "beat": 80,
+        "bar": 21,
+        "b": 1,
+        "t": 4799.999999999998,
+        "kind": "advance"
+      },
+      {
+        "beat": 81,
+        "bar": 21,
+        "b": 2,
+        "t": 5039.999999999998,
+        "kind": "advance"
+      },
+      {
+        "beat": 82,
+        "bar": 21,
+        "b": 3,
+        "t": 5279.999999999999,
+        "kind": "advance"
+      },
+      {
+        "beat": 83,
+        "bar": 21,
+        "b": 4,
+        "t": 5519.999999999999,
+        "kind": "advance"
+      },
+      {
+        "beat": 84,
+        "bar": 22,
+        "b": 1,
+        "t": 5760,
+        "kind": "advance"
+      },
+      {
+        "beat": 85,
+        "bar": 22,
+        "b": 2,
+        "t": 6000,
+        "kind": "advance"
+      },
+      {
+        "beat": 86,
+        "bar": 22,
+        "b": 3,
+        "t": 6239.999999999999,
+        "kind": "advance"
+      },
+      {
+        "beat": 87,
+        "bar": 22,
+        "b": 4,
+        "t": 6479.999999999999,
+        "kind": "advance"
+      }
+    ],
+    "window28-visible": [
+      {
+        "beat": 64,
+        "bar": 17,
+        "b": 1,
+        "t": 960
+      },
+      {
+        "beat": 65,
+        "bar": 17,
+        "b": 2,
+        "t": 1200
+      },
+      {
+        "beat": 66,
+        "bar": 17,
+        "b": 3,
+        "t": 1440
+      },
+      {
+        "beat": 67,
+        "bar": 17,
+        "b": 4,
+        "t": 1680
+      },
+      {
+        "beat": 68,
+        "bar": 18,
+        "b": 1,
+        "t": 1920
+      },
+      {
+        "beat": 69,
+        "bar": 18,
+        "b": 2,
+        "t": 2160
+      },
+      {
+        "beat": 70,
+        "bar": 18,
+        "b": 3,
+        "t": 2400
+      },
+      {
+        "beat": 71,
+        "bar": 18,
+        "b": 4,
+        "t": 2640
+      },
+      {
+        "beat": 72,
+        "bar": 19,
+        "b": 1,
+        "t": 2880
+      },
+      {
+        "beat": 73,
+        "bar": 19,
+        "b": 2,
+        "t": 3120
+      },
+      {
+        "beat": 74,
+        "bar": 19,
+        "b": 3,
+        "t": 3360
+      },
+      {
+        "beat": 75,
+        "bar": 19,
+        "b": 4,
+        "t": 3600
+      },
+      {
+        "beat": 76,
+        "bar": 20,
+        "b": 1,
+        "t": 3840
+      },
+      {
+        "beat": 77,
+        "bar": 20,
+        "b": 2,
+        "t": 4080
+      },
+      {
+        "beat": 78,
+        "bar": 20,
+        "b": 3,
+        "t": 4320
+      },
+      {
+        "beat": 79,
+        "bar": 20,
+        "b": 4,
+        "t": 4560
+      },
+      {
+        "beat": 80,
+        "bar": 21,
+        "b": 1,
+        "t": 4800
+      },
+      {
+        "beat": 81,
+        "bar": 21,
+        "b": 2,
+        "t": 5040
+      },
+      {
+        "beat": 82,
+        "bar": 21,
+        "b": 3,
+        "t": 5280
+      },
+      {
+        "beat": 83,
+        "bar": 21,
+        "b": 4,
+        "t": 5520
+      },
+      {
+        "beat": 84,
+        "bar": 22,
+        "b": 1,
+        "t": 5760
+      },
+      {
+        "beat": 85,
+        "bar": 22,
+        "b": 2,
+        "t": 6000
+      },
+      {
+        "beat": 86,
+        "bar": 22,
+        "b": 3,
+        "t": 6240
+      },
+      {
+        "beat": 87,
+        "bar": 22,
+        "b": 4,
+        "t": 6480
+      }
+    ],
+    "window28-callbackBudget": {
+      "N": 28,
+      "chainExecuted": 27,
+      "vtTotalExec": 27,
+      "budget": 64
+    }
+  },
+  "checks": [
+    {
+      "scenario": "main-before",
+      "name": "无页面错误",
+      "pass": true,
+      "detail": {
+        "pageErrors": [],
+        "consoleErrors": []
+      }
+    },
+    {
+      "scenario": "main-before",
+      "name": "ops 操作序列完整",
+      "pass": true,
+      "detail": [
+        "start@610",
+        "pause@1306",
+        "resume@1672",
+        "period@1852",
+        "block-arm@1861",
+        "block-start@1912",
+        "block-end@2332",
+        "checklist-open@2357",
+        "edition@2473",
+        "seek@2541",
+        "period@2714",
+        "pause@3374"
+      ]
+    },
+    {
+      "scenario": "main-before",
+      "name": "核对单记录与参考时序逐条一致（时间误差≤20ms）",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "scenario": "main-before",
+      "name": "拍首时间解析误差实际 < 5ms（同钟解析）",
+      "pass": true,
+      "detail": {
+        "maxTimeErr": 0
+      }
+    },
+    {
+      "scenario": "main-before",
+      "name": "存在 420ms 阻塞区间记录",
+      "pass": true,
+      "detail": {
+        "startAbs": 1912.2000000029802,
+        "endAbs": 2332.3000000044703,
+        "durationMs": 420,
+        "actualDurationMs": 420.1000000014901
+      }
+    },
+    {
+      "scenario": "main-before",
+      "name": "阻塞起点相对第16小节末拍结束为 -80ms（容差 70ms）",
+      "pass": true,
+      "detail": {
+        "placementErr": 0.3
+      }
+    },
+    {
+      "scenario": "main-before",
+      "name": "前阻塞确实始于末拍结束之前",
+      "pass": true,
+      "detail": {
+        "start": 1912.2000000029802,
+        "end": 1991.9000000034762
+      }
+    },
+    {
+      "scenario": "main-before",
+      "name": "恢复后引擎提交的首个画面=出画时实际演奏拍且 120ms 内",
+      "pass": true,
+      "detail": {
+        "firstRecoveryFrame": {
+          "beat": 64,
+          "wall": 2342.5
+        },
+        "frameLatency": 10.199999995529652,
+        "atEnd": {
+          "pos": 64.85100000000249,
+          "beat": 64,
+          "bar": 17,
+          "beatInBar": 1
+        }
+      }
+    },
+    {
+      "scenario": "main-before",
+      "name": "恢复帧 #status 小节/拍号与出画拍一致",
+      "pass": true,
+      "detail": {
+        "frame": {
+          "beat": 64,
+          "sb": "64",
+          "bar": "17",
+          "b": "1"
+        },
+        "atEnd": {
+          "pos": 64.85100000000249,
+          "beat": 64,
+          "bar": 17,
+          "beatInBar": 1
+        }
+      }
+    },
+    {
+      "scenario": "main-before",
+      "name": "恢复帧高亮小节/拍点 DOM 与出画拍一致",
+      "pass": true,
+      "detail": {
+        "activeBarDom": 17,
+        "beatInBar": 1,
+        "atEnd": {
+          "pos": 64.85100000000249,
+          "beat": 64,
+          "bar": 17,
+          "beatInBar": 1
+        }
+      }
+    },
+    {
+      "scenario": "main-before",
+      "name": "恢复后谱组正确（第2组 17–32）",
+      "pass": true,
+      "detail": {
+        "groupData": "2",
+        "text": "第 2 组（小节 17–32）"
+      }
+    },
+    {
+      "scenario": "main-before",
+      "name": "阻塞解除后 120ms 内核对单已可核对到解除时最新一拍",
+      "pass": true,
+      "detail": {
+        "ckLatency": 13.799999997019768,
+        "atEnd": {
+          "pos": 64.85100000000249,
+          "beat": 64,
+          "bar": 17,
+          "beatInBar": 1
+        }
+      }
+    },
+    {
+      "scenario": "main-before",
+      "name": "屏幕未依次补放已经过去的拍",
+      "pass": true,
+      "detail": {
+        "replayed": []
+      }
+    },
+    {
+      "scenario": "main-before",
+      "name": "打开核对单记录的末拍=打开时刻实际正在演奏的拍",
+      "pass": true,
+      "detail": {
+        "openDetail": {
+          "rowCount": 5,
+          "lastBeat": 64,
+          "lastBar": 17,
+          "lastBeatInBar": 1
+        },
+        "atOpen": {
+          "pos": 64.91350000000249,
+          "beat": 64,
+          "bar": 17,
+          "beatInBar": 1
+        }
+      }
+    },
+    {
+      "scenario": "main-before",
+      "name": "打开时最新一拍在解除后 120ms 内可核对",
+      "pass": true,
+      "detail": {
+        "ckOpenLatency": 13.799999997019768,
+        "openLastBeat": 64
+      }
+    },
+    {
+      "scenario": "main-before",
+      "name": "打开探针读到面板且 DOM 末行与引擎一致",
+      "pass": true,
+      "detail": {
+        "open": true,
+        "rowCount": 5,
+        "lastBeatDom": 64,
+        "lastBeatEngine": 64,
+        "pnow": 2364.39999999851,
+        "nodeMs": 4
+      }
+    },
+    {
+      "scenario": "main-before",
+      "name": "每个呈现帧的实际音符与该版谱源相符",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "scenario": "main-before",
+      "name": "演奏中已切 B 且定位 70：70 小节首音为 B 更正值 0",
+      "pass": true,
+      "detail": {
+        "edition": "B",
+        "bar70Pitches": [
+          0,
+          1,
+          4,
+          7
+        ],
+        "activeBar": "71",
+        "status": "第 71 小节 / 第 1 拍 已暂停"
+      }
+    },
+    {
+      "scenario": "main-before",
+      "name": "终态停在 70 组（65–80）且为暂停",
+      "pass": true,
+      "detail": {
+        "sessionStarted": true,
+        "running": false,
+        "ended": false,
+        "beat": 280,
+        "bar": 71,
+        "beatInBar": 1,
+        "frac": 0.5602499999944826,
+        "period": 160,
+        "edition": "B",
+        "targetBar": 70,
+        "originAbs": 609.6000000014901,
+        "recordCount": 11,
+        "visibleCount": 11,
+        "version": 19
+      }
+    },
+    {
+      "scenario": "main-before",
+      "name": "存在且仅存在一个主动定位记录（70 小节第一拍）",
+      "pass": true,
+      "detail": [
+        {
+          "beat": 276,
+          "bar": 70,
+          "beatInBar": 1,
+          "startAbs": 2540.7000000029802,
+          "t": 1931.1000000014901,
+          "kind": "seek",
+          "seekSeq": 1,
+          "missed": false
+        }
+      ]
+    },
+    {
+      "scenario": "main-before",
+      "name": "定位之前的记录全部保留（含起点 16 小节第1拍）",
+      "pass": true,
+      "detail": {
+        "beforeCount": 6,
+        "first": {
+          "beat": 60,
+          "bar": 16,
+          "beatInBar": 1,
+          "startAbs": 609.6000000014901,
+          "t": 0,
+          "kind": "start",
+          "missed": false
+        }
+      }
+    },
+    {
+      "scenario": "main-before",
+      "name": "定位没有补进越过的小节（无 中间拍记录）",
+      "pass": true,
+      "detail": {
+        "lastBeforeBeat": 65,
+        "skipped": []
+      }
+    },
+    {
+      "scenario": "main-before",
+      "name": "定位后按新时钟继续（160 改速后的拍首连续）",
+      "pass": true,
+      "detail": [
+        {
+          "beat": 277,
+          "kind": "advance",
+          "t": 2195
+        },
+        {
+          "beat": 278,
+          "kind": "advance",
+          "t": 2355
+        },
+        {
+          "beat": 279,
+          "kind": "advance",
+          "t": 2515
+        },
+        {
+          "beat": 280,
+          "kind": "advance",
+          "t": 2675
+        }
+      ]
+    },
+    {
+      "scenario": "main-before",
+      "name": "核对单中主动定位单独标记且带定位标签",
+      "pass": true,
+      "detail": {
+        "seekRow": {
+          "beat": 276,
+          "bar": 70,
+          "beatInBar": 1,
+          "t": 1931.1000000014901,
+          "kind": "seek",
+          "seek": "1",
+          "missed": "0",
+          "text": "#7第 70 小节 · 第 1 拍+1931 ms主动定位"
+        },
+        "seekTagText": "主动定位"
+      }
+    },
+    {
+      "scenario": "main-before",
+      "name": "核对单行数=实际条数（<24 不补空）",
+      "pass": true,
+      "detail": {
+        "dom": 11,
+        "visible": 11,
+        "panelOpen": true
+      }
+    },
+    {
+      "scenario": "main-before",
+      "name": "核对单顺序/小节/拍号/类型与记录一致",
+      "pass": true,
+      "detail": [
+        {
+          "b": 60,
+          "k": "start"
+        },
+        {
+          "b": 61,
+          "k": "advance"
+        },
+        {
+          "b": 62,
+          "k": "advance"
+        },
+        {
+          "b": 63,
+          "k": "advance"
+        },
+        {
+          "b": 64,
+          "k": "advance"
+        },
+        {
+          "b": 65,
+          "k": "advance"
+        },
+        {
+          "b": 276,
+          "k": "seek"
+        },
+        {
+          "b": 277,
+          "k": "advance"
+        },
+        {
+          "b": 278,
+          "k": "advance"
+        },
+        {
+          "b": 279,
+          "k": "advance"
+        },
+        {
+          "b": 280,
+          "k": "advance"
+        }
+      ]
+    },
+    {
+      "scenario": "main-before",
+      "name": "平稳演奏高亮拍首偏差在 [-20ms, +100ms]",
+      "pass": true,
+      "detail": {
+        "bad": [],
+        "range": {
+          "maxLate": 13.1,
+          "maxEarly": 4.9
+        }
+      }
+    },
+    {
+      "scenario": "main-before",
+      "name": "跟拍链实际执行回调 9 ≤ 2N+8=30",
+      "pass": true,
+      "detail": {
+        "chainRegistered": 14,
+        "chainExecuted": 9,
+        "chainSuperseded": 0,
+        "blockTimersRegistered": 1,
+        "syncCalls": 15
+      }
+    },
+    {
+      "scenario": "main-before",
+      "name": "页面全部定时/RAF 回调执行增量 10 ≤ 2N+8=30",
+      "pass": true,
+      "detail": {
+        "stReg": 15,
+        "stExec": 10,
+        "siReg": 0,
+        "siExec": 0,
+        "rafReg": 0,
+        "rafExec": 0
+      }
+    },
+    {
+      "scenario": "main-after",
+      "name": "无页面错误",
+      "pass": true,
+      "detail": {
+        "pageErrors": [],
+        "consoleErrors": []
+      }
+    },
+    {
+      "scenario": "main-after",
+      "name": "ops 操作序列完整",
+      "pass": true,
+      "detail": [
+        "start@593",
+        "pause@1288",
+        "resume@1656",
+        "period@1838",
+        "block-arm@1847",
+        "block-start@2059",
+        "block-end@2479",
+        "checklist-open@2495",
+        "edition@2588",
+        "seek@2661",
+        "period@2852",
+        "pause@3511"
+      ]
+    },
+    {
+      "scenario": "main-after",
+      "name": "核对单记录与参考时序逐条一致（时间误差≤20ms）",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "scenario": "main-after",
+      "name": "拍首时间解析误差实际 < 5ms（同钟解析）",
+      "pass": true,
+      "detail": {
+        "maxTimeErr": 0
+      }
+    },
+    {
+      "scenario": "main-after",
+      "name": "存在 420ms 阻塞区间记录",
+      "pass": true,
+      "detail": {
+        "startAbs": 2059.10000000149,
+        "endAbs": 2479.10000000149,
+        "durationMs": 420,
+        "actualDurationMs": 420
+      }
+    },
+    {
+      "scenario": "main-after",
+      "name": "阻塞起点相对第16小节末拍结束为 80ms（容差 70ms）",
+      "pass": true,
+      "detail": {
+        "placementErr": 2.2
+      }
+    },
+    {
+      "scenario": "main-after",
+      "name": "后阻塞确实始于末拍结束之后",
+      "pass": true,
+      "detail": {
+        "start": 2059.10000000149,
+        "end": 1976.9333333248912
+      }
+    },
+    {
+      "scenario": "main-after",
+      "name": "恢复后引擎提交的首个画面=出画时实际演奏拍且 120ms 内",
+      "pass": true,
+      "detail": {
+        "firstRecoveryFrame": {
+          "beat": 65,
+          "wall": 2486.10000000149
+        },
+        "frameLatency": 7,
+        "atEnd": {
+          "pos": 65.2554166666915,
+          "beat": 65,
+          "bar": 17,
+          "beatInBar": 2
+        }
+      }
+    },
+    {
+      "scenario": "main-after",
+      "name": "恢复帧 #status 小节/拍号与出画拍一致",
+      "pass": true,
+      "detail": {
+        "frame": {
+          "beat": 65,
+          "sb": "65",
+          "bar": "17",
+          "b": "2"
+        },
+        "atEnd": {
+          "pos": 65.2554166666915,
+          "beat": 65,
+          "bar": 17,
+          "beatInBar": 2
+        }
+      }
+    },
+    {
+      "scenario": "main-after",
+      "name": "恢复帧高亮小节/拍点 DOM 与出画拍一致",
+      "pass": true,
+      "detail": {
+        "activeBarDom": 17,
+        "beatInBar": 2,
+        "atEnd": {
+          "pos": 65.2554166666915,
+          "beat": 65,
+          "bar": 17,
+          "beatInBar": 2
+        }
+      }
+    },
+    {
+      "scenario": "main-after",
+      "name": "恢复后谱组正确（第2组 17–32）",
+      "pass": true,
+      "detail": {
+        "groupData": "2",
+        "text": "第 2 组（小节 17–32）"
+      }
+    },
+    {
+      "scenario": "main-after",
+      "name": "阻塞解除后 120ms 内核对单已可核对到解除时最新一拍",
+      "pass": true,
+      "detail": {
+        "ckLatency": 7,
+        "atEnd": {
+          "pos": 65.2554166666915,
+          "beat": 65,
+          "bar": 17,
+          "beatInBar": 2
+        }
+      }
+    },
+    {
+      "scenario": "main-after",
+      "name": "屏幕未依次补放已经过去的拍",
+      "pass": true,
+      "detail": {
+        "replayed": []
+      }
+    },
+    {
+      "scenario": "main-after",
+      "name": "打开核对单记录的末拍=打开时刻实际正在演奏的拍",
+      "pass": true,
+      "detail": {
+        "openDetail": {
+          "rowCount": 6,
+          "lastBeat": 65,
+          "lastBar": 17,
+          "lastBeatInBar": 2
+        },
+        "atOpen": {
+          "pos": 65.29466666668033,
+          "beat": 65,
+          "bar": 17,
+          "beatInBar": 2
+        }
+      }
+    },
+    {
+      "scenario": "main-after",
+      "name": "打开时最新一拍在解除后 120ms 内可核对",
+      "pass": true,
+      "detail": {
+        "ckOpenLatency": 7,
+        "openLastBeat": 65
+      }
+    },
+    {
+      "scenario": "main-after",
+      "name": "打开探针读到面板且 DOM 末行与引擎一致",
+      "pass": true,
+      "detail": {
+        "open": true,
+        "rowCount": 6,
+        "lastBeatDom": 65,
+        "lastBeatEngine": 65,
+        "pnow": 2529,
+        "nodeMs": 31
+      }
+    },
+    {
+      "scenario": "main-after",
+      "name": "每个呈现帧的实际音符与该版谱源相符",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "scenario": "main-after",
+      "name": "演奏中已切 B 且定位 70：70 小节首音为 B 更正值 0",
+      "pass": true,
+      "detail": {
+        "edition": "B",
+        "bar70Pitches": [
+          0,
+          1,
+          4,
+          7
+        ],
+        "activeBar": "71",
+        "status": "第 71 小节 / 第 1 拍 已暂停"
+      }
+    },
+    {
+      "scenario": "main-after",
+      "name": "终态停在 70 组（65–80）且为暂停",
+      "pass": true,
+      "detail": {
+        "sessionStarted": true,
+        "running": false,
+        "ended": false,
+        "beat": 280,
+        "bar": 71,
+        "beatInBar": 1,
+        "frac": 0.6003749999869683,
+        "period": 160,
+        "edition": "B",
+        "targetBar": 70,
+        "originAbs": 592.8999999985099,
+        "recordCount": 11,
+        "visibleCount": 11,
+        "version": 19
+      }
+    },
+    {
+      "scenario": "main-after",
+      "name": "存在且仅存在一个主动定位记录（70 小节第一拍）",
+      "pass": true,
+      "detail": [
+        {
+          "beat": 276,
+          "bar": 70,
+          "beatInBar": 1,
+          "startAbs": 2660.6999999955297,
+          "t": 2067.7999999970198,
+          "kind": "seek",
+          "seekSeq": 1,
+          "missed": false
+        }
+      ]
+    },
+    {
+      "scenario": "main-after",
+      "name": "定位之前的记录全部保留（含起点 16 小节第1拍）",
+      "pass": true,
+      "detail": {
+        "beforeCount": 6,
+        "first": {
+          "beat": 60,
+          "bar": 16,
+          "beatInBar": 1,
+          "startAbs": 592.8999999985099,
+          "t": 0,
+          "kind": "start",
+          "missed": false
+        }
+      }
+    },
+    {
+      "scenario": "main-after",
+      "name": "定位没有补进越过的小节（无 中间拍记录）",
+      "pass": true,
+      "detail": {
+        "lastBeforeBeat": 65,
+        "skipped": []
+      }
+    },
+    {
+      "scenario": "main-after",
+      "name": "定位后按新时钟继续（160 改速后的拍首连续）",
+      "pass": true,
+      "detail": [
+        {
+          "beat": 277,
+          "kind": "advance",
+          "t": 2342
+        },
+        {
+          "beat": 278,
+          "kind": "advance",
+          "t": 2502
+        },
+        {
+          "beat": 279,
+          "kind": "advance",
+          "t": 2662
+        },
+        {
+          "beat": 280,
+          "kind": "advance",
+          "t": 2822
+        }
+      ]
+    },
+    {
+      "scenario": "main-after",
+      "name": "核对单中主动定位单独标记且带定位标签",
+      "pass": true,
+      "detail": {
+        "seekRow": {
+          "beat": 276,
+          "bar": 70,
+          "beatInBar": 1,
+          "t": 2067.7999999970198,
+          "kind": "seek",
+          "seek": "1",
+          "missed": "0",
+          "text": "#7第 70 小节 · 第 1 拍+2068 ms主动定位"
+        },
+        "seekTagText": "主动定位"
+      }
+    },
+    {
+      "scenario": "main-after",
+      "name": "核对单行数=实际条数（<24 不补空）",
+      "pass": true,
+      "detail": {
+        "dom": 11,
+        "visible": 11,
+        "panelOpen": true
+      }
+    },
+    {
+      "scenario": "main-after",
+      "name": "核对单顺序/小节/拍号/类型与记录一致",
+      "pass": true,
+      "detail": [
+        {
+          "b": 60,
+          "k": "start"
+        },
+        {
+          "b": 61,
+          "k": "advance"
+        },
+        {
+          "b": 62,
+          "k": "advance"
+        },
+        {
+          "b": 63,
+          "k": "advance"
+        },
+        {
+          "b": 64,
+          "k": "advance"
+        },
+        {
+          "b": 65,
+          "k": "advance"
+        },
+        {
+          "b": 276,
+          "k": "seek"
+        },
+        {
+          "b": 277,
+          "k": "advance"
+        },
+        {
+          "b": 278,
+          "k": "advance"
+        },
+        {
+          "b": 279,
+          "k": "advance"
+        },
+        {
+          "b": 280,
+          "k": "advance"
+        }
+      ]
+    },
+    {
+      "scenario": "main-after",
+      "name": "平稳演奏高亮拍首偏差在 [-20ms, +100ms]",
+      "pass": true,
+      "detail": {
+        "bad": [],
+        "range": {
+          "maxLate": 16.2,
+          "maxEarly": 6.4
+        }
+      }
+    },
+    {
+      "scenario": "main-after",
+      "name": "跟拍链实际执行回调 9 ≤ 2N+8=30",
+      "pass": true,
+      "detail": {
+        "chainRegistered": 14,
+        "chainExecuted": 9,
+        "chainSuperseded": 0,
+        "blockTimersRegistered": 1,
+        "syncCalls": 15
+      }
+    },
+    {
+      "scenario": "main-after",
+      "name": "页面全部定时/RAF 回调执行增量 10 ≤ 2N+8=30",
+      "pass": true,
+      "detail": {
+        "stReg": 15,
+        "stExec": 10,
+        "siReg": 0,
+        "siExec": 0,
+        "rafReg": 0,
+        "rafExec": 0
+      }
+    },
+    {
+      "scenario": "window28",
+      "name": "无页面错误",
+      "pass": true,
+      "detail": {
+        "pageErrors": [],
+        "consoleErrors": []
+      }
+    },
+    {
+      "scenario": "window28",
+      "name": "持续演奏产生至少 28 个拍首记录",
+      "pass": true,
+      "detail": {
+        "count": 28
+      }
+    },
+    {
+      "scenario": "window28",
+      "name": "28 拍时间线与参考器一致（误差≤20ms）",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "scenario": "window28",
+      "name": "核对单 DOM 渲染 24 行且与记录窗口一致",
+      "pass": true,
+      "detail": {
+        "dom": [
+          {
+            "beat": 64,
+            "bar": 17,
+            "b": 1,
+            "t": 960.0000000000005,
+            "kind": "advance"
+          },
+          {
+            "beat": 65,
+            "bar": 17,
+            "b": 2,
+            "t": 1200.0000000000016,
+            "kind": "advance"
+          },
+          {
+            "beat": 66,
+            "bar": 17,
+            "b": 3,
+            "t": 1440.0000000000018,
+            "kind": "advance"
+          }
+        ],
+        "domTail": [
+          {
+            "beat": 86,
+            "bar": 22,
+            "b": 3,
+            "t": 6239.999999999999,
+            "kind": "advance"
+          },
+          {
+            "beat": 87,
+            "bar": 22,
+            "b": 4,
+            "t": 6479.999999999999,
+            "kind": "advance"
+          }
+        ]
+      }
+    },
+    {
+      "scenario": "window28",
+      "name": "最近24拍数量恰为 24",
+      "pass": true,
+      "detail": {
+        "n": 24,
+        "total": 28
+      }
+    },
+    {
+      "scenario": "window28",
+      "name": "窗口起点=第17小节第1拍 @960ms（第5个拍首）",
+      "pass": true,
+      "detail": {
+        "beat": 64,
+        "bar": 17,
+        "beatInBar": 1,
+        "startAbs": 1749.69999999553,
+        "t": 960.0000000000005,
+        "kind": "advance",
+        "missed": false
+      }
+    },
+    {
+      "scenario": "window28",
+      "name": "窗口止点=第22小节第4拍 @6480ms（第28个拍首）",
+      "pass": true,
+      "detail": {
+        "beat": 87,
+        "bar": 22,
+        "beatInBar": 4,
+        "startAbs": 7269.699999995529,
+        "t": 6479.999999999999,
+        "kind": "advance",
+        "missed": false
+      }
+    },
+    {
+      "scenario": "window28",
+      "name": "暂停后状态为已暂停且停在第28拍内（frac>0）",
+      "pass": true,
+      "detail": {
+        "sessionStarted": true,
+        "running": false,
+        "ended": false,
+        "beat": 87,
+        "bar": 22,
+        "beatInBar": 4,
+        "frac": 0.09166666666666856,
+        "period": 240,
+        "edition": "A",
+        "targetBar": 16,
+        "originAbs": 789.6999999955297,
+        "recordCount": 28,
+        "visibleCount": 24,
+        "version": 30
+      }
+    },
+    {
+      "scenario": "window28",
+      "name": "窗口内 24 拍全局序号连续无缺",
+      "pass": true,
+      "detail": [
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87
+      ]
+    },
+    {
+      "scenario": "window28",
+      "name": "相邻拍首间隔均为 240ms（误差≤20）",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "scenario": "window28",
+      "name": "28 拍高亮时序全部满足 [-20,+100]ms",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "scenario": "window28",
+      "name": "28 拍回调预算：链执行 27 ≤ 64",
+      "pass": true,
+      "detail": {
+        "chainRegistered": 28,
+        "chainExecuted": 27,
+        "chainSuperseded": 0,
+        "blockTimersRegistered": 0,
+        "syncCalls": 28
+      }
+    },
+    {
+      "scenario": "window28",
+      "name": "28 拍页面定时器/RAF 执行增量 27 ≤ 64",
+      "pass": true,
+      "detail": {
+        "stExec": 27,
+        "siExec": 0,
+        "rafExec": 0,
+        "stReg": 28,
+        "siReg": 0,
+        "rafReg": 0
+      }
+    },
+    {
+      "scenario": "static-scores",
+      "name": "两份谱均为 96 小节、每小节四拍结构数据",
+      "pass": true,
+      "detail": {
+        "A": 96,
+        "B": 96
+      }
+    },
+    {
+      "scenario": "static-scores",
+      "name": "B 仅更正第 1、70 小节第一音（与 A 逐小节逐音比对）",
+      "pass": true,
+      "detail": {
+        "A1": 7,
+        "B1": 9,
+        "A70": 10,
+        "B70": 0
+      }
+    },
+    {
+      "scenario": "static-scores",
+      "name": "两版 × 六组共 192 个小节的 DOM 音符与谱源逐音一致",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "scenario": "static-scores",
+      "name": "DOM 中 B 第70小节首音=0 且位于 65–80 组",
+      "pass": true,
+      "detail": {
+        "first": 0,
+        "all": [
+          0,
+          1,
+          4,
+          7
+        ],
+        "group": "第 5 组（小节 65–80）"
+      }
+    },
+    {
+      "scenario": "static-scores",
+      "name": "静态场景无页面错误",
+      "pass": true,
+      "detail": {
+        "pageErrors": [],
+        "consoleErrors": []
+      }
+    }
+  ]
+}
